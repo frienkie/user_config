@@ -20,8 +20,8 @@ pedestrians:
     weight: ckpt_jrdb_ann_drow3_e40.pth
   ped_property:
     - name: human_1
-      pose: 13.75 2.05 1 0 0 1.57
-      velocity: 0.5
+      pose: 13.75 0.0 1 0 0 1.57
+      velocity: 1.0
       radius: 0.4
       cycle: true
       # time_delay: 5
@@ -29,20 +29,20 @@ pedestrians:
         model_1: ground_plane
         model_2: turtlebot3_waffle_pi_addvio
       trajectory:
-        goal_point_1: -1.95 2.05 1 0 0 -3.14
-        goal_point_2: 13.75 2.05 1 0 0 0
-    - name: human_2
-      pose: 6.75 2.05 1 0 0 0
-      velocity: 0.5
-      radius: 0.4
-      cycle: true
-      # time_delay: 3
-      ignore:
-        model_1: ground_plane
-        model_2: turtlebot3_waffle_pi_addvio
-      trajectory:
-        goal_point_1: 13.75 2.05 1 0 0 3.14
-        goal_point_2: -1.95 2.05 1 0 0 3.14
+        goal_point_1: -1.95 0.0 1 0 0 -3.14
+        goal_point_2: 13.75 0.0 1 0 0 0
+    # - name: human_2
+    #   pose: 6.75 2.05 1 0 0 0
+    #   velocity: 1.0
+    #   radius: 0.4
+    #   cycle: true
+    #   # time_delay: 3
+    #   ignore:
+    #     model_1: ground_plane
+    #     model_2: turtlebot3_waffle_pi_addvio
+    #   trajectory:
+    #     goal_point_1: 13.75 2.05 1 0 0 3.14
+    #     goal_point_2: -1.95 2.05 1 0 0 3.14
     # - name: human_3
     #   pose: 0 -4 1 0 0 0
     #   velocity: 0.8

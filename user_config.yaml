@@ -3,7 +3,7 @@ world: factory1
 robot_config:
   robot_type: turtlebot3_waffle_pi_addvio
   robot_x_pos: 0.0
-  robot_y_pos: 1.45
+  robot_y_pos: 0.0
   robot_z_pos: 0.0
   robot_yaw: 0.0
 rviz_file: sim_env.rviz
